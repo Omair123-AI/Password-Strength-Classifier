@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Password Strength Checker</h1>
+    <p class="sub">Your password is analysed by an ML model. It is never stored.</p>
+
+    <div class="input-row">
+      <input id="pw" type="password" maxlength="128" autocomplete="off" spellcheck="false" placeholder="Enter a password">
+      <button id="toggle" type="button" aria-label="Show or hide password">Show</button>
+    </div>
+
+    <div class="meter"><div id="bar"></div></div>
+    <div class="status">
+      <span id="strength"></span>
+      <span id="confidence"></span>
+    </div>
+
+    <div id="stats" class="stats" hidden>
+      <div class="stat"><b id="s-length">0</b><span>Length</span></div>
+      <div class="stat"><b id="s-lower">0</b><span>Lower</span></div>
+      <div class="stat"><b id="s-upper">0</b><span>Upper</span></div>
+      <div class="stat"><b id="s-digit">0</b><span>Numbers</span></div>
+      <div class="stat"><b id="s-special">0</b><span>Special</span></div>
+    </div>
+
+    <div id="tips-box" class="tips" hidden>
+      <h3>Tips to improve</h3>
+      <ul id="tips"></ul>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

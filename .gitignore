@@ -1,0 +1,5 @@
+dataset/data.csv
+__pycache__/
+*.pyc
+venv/
+.venv/
